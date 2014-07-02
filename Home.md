@@ -8,9 +8,12 @@
  * You have normal access and grater privileges than author of this round
  * You are author of this round
 * Problem in round is also a round
+
 ## Tasks
 * Max name length is 128 characters
+
 ## Checkers
 * Max name length is 32 characters
+
 ***
 This file could be edited over time
